@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment and Secrets (STRICT: Never commit secrets)
+.env
+*.env
+!.env.example
+ibm-credentials.env
+
+# Cache and local runtime data
+data/cache/*
+!data/cache/.gitkeep
+tmp/
+*.log
+
+# Node / Frontend
+node_modules/
+.npm
+.vite/
+!frontend/dist/
+!frontend/dist/**
+frontend/dist/.vite/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

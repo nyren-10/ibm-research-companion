@@ -1,0 +1,370 @@
+[
+  {
+    "pair_id": "pair_01",
+    "claim_a": {
+      "id": "c1_a",
+      "paper_id": "paper_rag_01",
+      "task": "Information Retrieval",
+      "dataset": "MS-MARCO",
+      "metric": "Recall@20",
+      "value": 84.2,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c1_b",
+      "paper_id": "paper_rag_02",
+      "task": "Information Retrieval",
+      "dataset": "MS-MARCO",
+      "metric": "Recall@20",
+      "value": 68.1,
+      "direction": "degrades"
+    },
+    "is_contradiction": true,
+    "conflict_type": "direction"
+  },
+  {
+    "pair_id": "pair_02",
+    "claim_a": {
+      "id": "c2_a",
+      "paper_id": "paper_dpo_01",
+      "task": "Code Generation",
+      "dataset": "HumanEval",
+      "metric": "Pass@1",
+      "value": 62.4,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c2_b",
+      "paper_id": "paper_dpo_02",
+      "task": "Code Generation",
+      "dataset": "HumanEval",
+      "metric": "Pass@1",
+      "value": 61.8,
+      "direction": "improves"
+    },
+    "is_contradiction": false,
+    "conflict_type": null
+  },
+  {
+    "pair_id": "pair_03",
+    "claim_a": {
+      "id": "c3_a",
+      "paper_id": "paper_quant_01",
+      "task": "Mathematical Reasoning",
+      "dataset": "GSM8K",
+      "metric": "Accuracy",
+      "value": 78.5,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c3_b",
+      "paper_id": "paper_quant_02",
+      "task": "Mathematical Reasoning",
+      "dataset": "GSM8K",
+      "metric": "Accuracy",
+      "value": 54.2,
+      "direction": "degrades"
+    },
+    "is_contradiction": true,
+    "conflict_type": "direction"
+  },
+  {
+    "pair_id": "pair_04",
+    "claim_a": {
+      "id": "c4_a",
+      "paper_id": "paper_lora_01",
+      "task": "General Knowledge Reasoning",
+      "dataset": "MMLU",
+      "metric": "Accuracy",
+      "value": 71.0,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c4_b",
+      "paper_id": "paper_lora_02",
+      "task": "General Knowledge Reasoning",
+      "dataset": "MMLU",
+      "metric": "Accuracy",
+      "value": 70.4,
+      "direction": "improves"
+    },
+    "is_contradiction": false,
+    "conflict_type": null
+  },
+  {
+    "pair_id": "pair_05",
+    "claim_a": {
+      "id": "c5_a",
+      "paper_id": "paper_attn_01",
+      "task": "Language Modeling",
+      "dataset": "WikiText-103",
+      "metric": "Perplexity",
+      "value": 14.2,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c5_b",
+      "paper_id": "paper_attn_02",
+      "task": "Language Modeling",
+      "dataset": "WikiText-103",
+      "metric": "Perplexity",
+      "value": 26.8,
+      "direction": "degrades"
+    },
+    "is_contradiction": true,
+    "conflict_type": "direction"
+  },
+  {
+    "pair_id": "pair_06",
+    "claim_a": {
+      "id": "c6_a",
+      "paper_id": "paper_cot_01",
+      "task": "Mathematical Reasoning",
+      "dataset": "MATH",
+      "metric": "Accuracy",
+      "value": 44.5,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c6_b",
+      "paper_id": "paper_cot_02",
+      "task": "Mathematical Reasoning",
+      "dataset": "MATH",
+      "metric": "Accuracy",
+      "value": 43.8,
+      "direction": "improves"
+    },
+    "is_contradiction": false,
+    "conflict_type": null
+  },
+  {
+    "pair_id": "pair_07",
+    "claim_a": {
+      "id": "c7_a",
+      "paper_id": "paper_spec_01",
+      "task": "Inference Latency",
+      "dataset": "HumanEval",
+      "metric": "Throughput",
+      "value": 85.0,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c7_b",
+      "paper_id": "paper_spec_02",
+      "task": "Inference Latency",
+      "dataset": "HumanEval",
+      "metric": "Throughput",
+      "value": 52.0,
+      "direction": "degrades"
+    },
+    "is_contradiction": true,
+    "conflict_type": "direction"
+  },
+  {
+    "pair_id": "pair_08",
+    "claim_a": {
+      "id": "c8_a",
+      "paper_id": "paper_rlhf_01",
+      "task": "Safety Alignment",
+      "dataset": "Anthropic-HH",
+      "metric": "Accuracy",
+      "value": 82.1,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c8_b",
+      "paper_id": "paper_rlhf_02",
+      "task": "Safety Alignment",
+      "dataset": "Anthropic-HH",
+      "metric": "Accuracy",
+      "value": 81.5,
+      "direction": "improves"
+    },
+    "is_contradiction": false,
+    "conflict_type": null
+  },
+  {
+    "pair_id": "pair_09",
+    "claim_a": {
+      "id": "c9_a",
+      "paper_id": "paper_distill_01",
+      "task": "General Knowledge Reasoning",
+      "dataset": "ARC",
+      "metric": "Accuracy",
+      "value": 88.0,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c9_b",
+      "paper_id": "paper_distill_02",
+      "task": "General Knowledge Reasoning",
+      "dataset": "ARC",
+      "metric": "Accuracy",
+      "value": 74.0,
+      "direction": "degrades"
+    },
+    "is_contradiction": true,
+    "conflict_type": "magnitude"
+  },
+  {
+    "pair_id": "pair_10",
+    "claim_a": {
+      "id": "c10_a",
+      "paper_id": "paper_moe_01",
+      "task": "Language Modeling",
+      "dataset": "HellaSwag",
+      "metric": "Accuracy",
+      "value": 84.1,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c10_b",
+      "paper_id": "paper_moe_02",
+      "task": "Language Modeling",
+      "dataset": "HellaSwag",
+      "metric": "Accuracy",
+      "value": 83.9,
+      "direction": "improves"
+    },
+    "is_contradiction": false,
+    "conflict_type": null
+  },
+  {
+    "pair_id": "pair_11",
+    "claim_a": {
+      "id": "c11_a",
+      "paper_id": "paper_rag_multi_01",
+      "task": "Multi-hop QA",
+      "dataset": "HotpotQA",
+      "metric": "F1",
+      "value": 76.5,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c11_b",
+      "paper_id": "paper_rag_multi_02",
+      "task": "Multi-hop QA",
+      "dataset": "HotpotQA",
+      "metric": "F1",
+      "value": 58.2,
+      "direction": "degrades"
+    },
+    "is_contradiction": true,
+    "conflict_type": "direction"
+  },
+  {
+    "pair_id": "pair_12",
+    "claim_a": {
+      "id": "c12_a",
+      "paper_id": "paper_vision_01",
+      "task": "Visual QA",
+      "dataset": "VQAv2",
+      "metric": "Accuracy",
+      "value": 79.2,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c12_b",
+      "paper_id": "paper_vision_02",
+      "task": "Visual QA",
+      "dataset": "VQAv2",
+      "metric": "Accuracy",
+      "value": 78.8,
+      "direction": "improves"
+    },
+    "is_contradiction": false,
+    "conflict_type": null
+  },
+  {
+    "pair_id": "pair_13",
+    "claim_a": {
+      "id": "c13_a",
+      "paper_id": "paper_tool_01",
+      "task": "Tool Use",
+      "dataset": "ToolBench",
+      "metric": "Pass@1",
+      "value": 68.0,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c13_b",
+      "paper_id": "paper_tool_02",
+      "task": "Tool Use",
+      "dataset": "ToolBench",
+      "metric": "Pass@1",
+      "value": 46.5,
+      "direction": "degrades"
+    },
+    "is_contradiction": true,
+    "conflict_type": "direction"
+  },
+  {
+    "pair_id": "pair_14",
+    "claim_a": {
+      "id": "c14_a",
+      "paper_id": "paper_long_01",
+      "task": "Long Context Retrieval",
+      "dataset": "L-Eval",
+      "metric": "Accuracy",
+      "value": 72.0,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c14_b",
+      "paper_id": "paper_long_02",
+      "task": "Long Context Retrieval",
+      "dataset": "L-Eval",
+      "metric": "Accuracy",
+      "value": 71.4,
+      "direction": "improves"
+    },
+    "is_contradiction": false,
+    "conflict_type": null
+  },
+  {
+    "pair_id": "pair_15",
+    "claim_a": {
+      "id": "c15_a",
+      "paper_id": "paper_agent_mem_01",
+      "task": "Agent Planning",
+      "dataset": "WebArena",
+      "metric": "Success Rate",
+      "value": 38.5,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c15_b",
+      "paper_id": "paper_agent_mem_02",
+      "task": "Agent Planning",
+      "dataset": "WebArena",
+      "metric": "Success Rate",
+      "value": 18.2,
+      "direction": "degrades"
+    },
+    "is_contradiction": true,
+    "conflict_type": "direction"
+  },
+  {
+    "pair_id": "pair_16",
+    "claim_a": {
+      "id": "c16_a",
+      "paper_id": "paper_agent_mem_03",
+      "task": "Agent Planning",
+      "dataset": "WebArena",
+      "metric": "Success Rate",
+      "value": 37.9,
+      "direction": "improves"
+    },
+    "claim_b": {
+      "id": "c16_b",
+      "paper_id": "paper_agent_mem_04",
+      "task": "Agent Planning",
+      "dataset": "WebArena",
+      "metric": "Success Rate",
+      "value": 36.8,
+      "direction": "improves"
+    },
+    "is_contradiction": false,
+    "conflict_type": null
+  }
+]
